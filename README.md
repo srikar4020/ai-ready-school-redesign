@@ -6,7 +6,7 @@
 2. Hero section does not clearly explain the product.
 3. Too many products are shown without clarity.
 4. Weak call-to-action reduces conversions.
-5. No trust signals like testimonials.
+5. Lack of trust signals like testimonials.
 
 ## Design Approach
 
@@ -14,6 +14,7 @@
 - Clear hero message
 - Structured product cards
 - Strong CTA (Book Demo)
+- Added testimonial section to build trust and credibility
 
 ## Prioritization
 
@@ -24,9 +25,14 @@ Focused on:
 
 These have the highest impact on user understanding.
 
+## Responsiveness
+
+The layout adapts across mobile and desktop using responsive utilities like flexbox and grid, ensuring the design does not break on different screen sizes.
+
+
 ## Future Improvements
 
-- Add testimonials
-- Improve UI polish
-- Add animations
-- Better mobile design
+- Add real testimonials and school logos
+- Improve UI polish (spacing, typography)
+- Add animations and interactions
+- Expand to full-page redesign
